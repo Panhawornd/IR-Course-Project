@@ -3,3 +3,4 @@ scrape/data
 scrape/pdfs
 scrape/pdfs_test
 __pycache__/
+.venv/
